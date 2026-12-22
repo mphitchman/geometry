@@ -6,7 +6,7 @@ This repository contains the text in all its output forms: html, screen pdf, and
 
 
 <a href="https://mphitchman.com/gct">
-  <img src="https://mphitchman.com/images/cover18.png" alt="text cover" style="width:100px;"/>
+  <img src="https://mphitchman.com/geometry/images/cover18.png" alt="text cover" style="width:100px;"/>
 </a>
 
 
